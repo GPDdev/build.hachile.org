@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e15">
+  <meta name="description" content="Hachile Build 是 GPDdev 的公开项目看板。跟进开发里程碑，查看路线图和更新记录，参与新功能测试。">
+  <title>项目看板 | Hachile Build</title>
+  <link rel="canonical" href="https://build.hachile.org/">
+  <link rel="icon" href="./assets/cube.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" as="image" href="./assets/construction.png">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content" data-text="skip">跳到项目内容</a>
+  <header class="site-head">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#board"><img width="32" height="32" src="./assets/cube.svg" alt="">Hachile<span>Build</span></a>
+      <nav id="nav" aria-label="主导航"></nav>
+      <div class="utilities">
+        <button type="button" id="language" lang="en" aria-label="English">EN</button>
+        <span class="separator"></span>
+        <a class="github" href="https://github.com/GPDdev/build.hachile.org" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.55 11.55 0 0 0-3.65 22.51c.57.11.78-.24.78-.55v-2.18c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.18 1.76 1.18 1.04 1.76 2.7 1.25 3.37.95.1-.74.4-1.25.73-1.54-2.56-.3-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.78 0c2.2-1.5 3.17-1.19 3.17-1.19.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.22c0 .31.2.67.79.55A11.55 11.55 0 0 0 12 .7Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap splash">
+        <div class="eyebrow"><i aria-hidden="true"></i>BUILD IN PUBLIC</div>
+        <h1><span id="heading">项目开发看板</span><span class="cursor" aria-hidden="true"></span></h1>
+        <p id="tagline">跟进开发进度，查看后续计划，抢先体验新功能。</p>
+        <div class="actions" id="actions"></div>
+      </div>
+    </div>
+    <div class="wrap content" id="content" tabindex="-1">
+      <div id="toolbar">
+        <div class="filters" id="filters"></div>
+        <div class="tools">
+          <label class="search">
+            <span id="magnifier"></span>
+            <input id="search" type="search" maxlength="100" autocomplete="off" placeholder="搜索项目" aria-label="搜索项目">
+            <kbd>/</kbd>
+          </label>
+          <div class="layout" id="layout"></div>
+        </div>
+      </div>
+      <div id="result-count" class="sr-only" aria-live="polite"></div>
+      <div id="results"></div>
+      <noscript>请启用 JavaScript 查看项目进度。<a href="https://dev.hachile.org/">浏览项目作品集</a></noscript>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 GPDdev</span>
+    <a href="https://home.hachile.org/" data-text="home">个人主页</a>
+    <a href="https://dev.hachile.org/" data-text="portfolio">项目作品集</a>
+    <a href="https://site.hachile.org/" data-text="directory">站点目录</a>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>
